@@ -92,9 +92,9 @@ Microservices-Assignment
 
 ## 📸 Eureka Dashboard
 
-```markdown
+
 ![Eureka Dashboard](screenshots/eureka-dashboard.png)
-```
+
 
 The Eureka dashboard displays all registered microservices and their current status.
 
@@ -102,9 +102,9 @@ The Eureka dashboard displays all registered microservices and their current sta
 
 ## 📸 Final Aggregated Response
 
-```markdown
+
 ![Final Response](screenshots/final-response.png)
-```
+
 
 The Student Service successfully aggregates data from Address Service and Marks Service into a single API response.
 
